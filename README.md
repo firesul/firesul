@@ -3,7 +3,7 @@
 Ingeniería en Sistemas · Instituto Tecnológico de Ensenada (TecNM)  
 Desarrollo full-stack, aplicaciones móviles y experiencias web en tiempo real.
 
-[GitHub](https://github.com/firesul) · [RokoPay en vivo](https://rokopay.onrender.com)
+[GitHub](https://github.com/firesul) · [RokoPay en vivo](https://rokopay.firesul.tech)
 
 ---
 
@@ -37,7 +37,7 @@ Desarrollo full-stack, aplicaciones móviles y experiencias web en tiempo real.
 ### Proyectos Destacados
 
 #### [RokoPay](https://github.com/firesul/rokopay) — Rockola Digital SaaS con CoDi (`0%` comisión)
-`Node.js` · `WebSockets` · `Neon PostgreSQL` · `Three.js` · `Pey CoDi` · [Demo en vivo](https://rokopay.onrender.com)
+`Node.js` · `WebSockets` · `Neon PostgreSQL` · `Three.js` · `Pey CoDi` · [Demo en vivo](https://rokopay.firesul.tech)
 
 Plataforma multi-sala en tiempo real para bares, cafeterías, restaurantes y gimnasios que conecta la pantalla del local con el teléfono del cliente mediante **CoDi (Banxico)**.
 - Cobros duales (**QR CoDi** y **Notificación Push a 10 dígitos**) verificados con `standardwebhooks` y conciliación automática con folio, desglose Subtotal/IVA 16% y exportación CSV.
